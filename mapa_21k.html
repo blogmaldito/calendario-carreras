@@ -91,7 +91,7 @@ var RACES = [
 {"name":"MITJA DE RAMS","loc":"Vic","dist":"21k · 5k","date":"21/03","month":"Marzo 2027","doy":446,"confirmed":true,"web":"https://www.lamitjaderams.cat/","guideUrl":"https://wp.me/pNuBu-qqL","lat":41.9307,"lng":2.2541},
 {"name":"MITJA PLA DE L'ESTANY","loc":"Banyoles","dist":"21k · 6k","date":"4/04","month":"Abril 2027","doy":460,"confirmed":true,"web":"https://cnbanyoles.cat/competicions/mitja-marato-del-pla-de-lestany/","guideUrl":"https://wp.me/pNuBu-nQL","lat":42.1172,"lng":2.7651},
 {"name":"MITJA MIAMI PLATJA","loc":"Montroig del Camp","dist":"21k · 10k · 5k","date":"4/04","month":"Abril 2027","doy":460,"confirmed":false,"web":"https://webtretzesports.wixsite.com/mitjamiamiplatja","guideUrl":"","lat":41.0716,"lng":1.0298},
-{"name":"MITJA COSTA BRAVA","loc":"Sant Antoni de Calonge / Palamós","dist":"21k · 10k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":false,"web":"https://www.instagram.com/viabrava21/","guideUrl":"","lat":41.8383,"lng":3.0969},
+{"name":"MITJA COSTA BRAVA","loc":"Palamós","dist":"21k · 10k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":true,"web":"https://viabrava.cat/","guideUrl":"","lat":41.8383,"lng":3.0969},
 {"name":"MITJA DE MONTORNÈS","loc":"Montornès","dist":"21k · 6k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":false,"web":"https://mitjamontornes.com/","guideUrl":"https://wp.me/pNuBu-nPO","lat":41.5392,"lng":2.2696},
 {"name":"MITJA D'EMPÚRIES","loc":"L'Escala","dist":"21k · 42k · 10k ·5k","date":"18/04","month":"Abril 2027","doy":474,"confirmed":true,"web":"https://esportslescala.cat/marato-dempuries/","guideUrl":"","lat":42.1151,"lng":3.1348},
 {"name":"MITJA DELTA DE L'EBRE","loc":"Poblenou del Delta","dist":"21k","date":"18/04","month":"Abril 2027","doy":474,"confirmed":true,"web":"https://mitjadeltadelebre.com/","guideUrl":"","lat":40.7275,"lng":0.6792},
@@ -112,7 +112,7 @@ var RACES = [
 {"name":"MITJA DANI DEL MARESME","loc":"Premià de Mar","dist":"21k · 10k · 6k","date":"21/11","month":"Noviembre 2027","doy":691,"confirmed":false,"web":"https://lacursadani.com/service/cursa-dani-maresme/","guideUrl":"https://wp.me/pNuBu-p91","lat":42.2669,"lng":2.9609},
 {"name":"MITJA DE L'ESPIRALL","loc":"Vilafranca","dist":"21k · 5k","date":"21/11","month":"Noviembre 2027","doy":691,"confirmed":true,"web":"https://mitja.vilafranca.cat/","guideUrl":"https://wp.me/pNuBu-p9o","lat":41.3464,"lng":1.7016},
 {"name":"MITJA DE FIGUERES","loc":"Figueres","dist":"21k · 10k","date":"5/12","month":"Diciembre 2027","doy":705,"confirmed":true,"web":"https://www.instagram.com/mitjafigueres/?hl=es","guideUrl":"https://wp.me/pNuBu-gWe","lat":42.2669,"lng":2.9609},
-{"name":"MITJA MATARÓ","loc":"Mataró","dist":"21k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":true,"web":"https://lamitjaasi.org/","guideUrl":"https://wp.me/pNuBu-oXw","lat":41.5389,"lng":2.4476},
+{"name":"MITJA MATARÓ","loc":"Mataró","dist":"21k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":true,"web":"https://lamitjaasi.org/","guideUrl":"","lat":41.5389,"lng":2.4476},
 {"name":"MITJA DE VILANOVA","loc":"Vilanova i G.","dist":"21k · 10k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":false,"web":"http://mitjavilanova.com/","guideUrl":"https://wp.me/pNuBu-pkH","lat":41.2228,"lng":1.7257}
 ];
 
@@ -191,7 +191,7 @@ function renderMarkers() {
       p += '<div class="popup-sub">' + r.loc + " &middot; " + r.date + " &middot; " + r.month + "</div>";
       p += '<div style="font-size:11px;color:#777;margin-bottom:4px">' + r.dist + "</div>";
       if (r.web) p += '<a class="popup-link" href="' + r.web + '" target="_blank" rel="noopener">Web oficial</a>';
-      if (r.guideUrl) p += '<a class="popup-guide" href="' + r.guideUrl + '" target="_blank" rel="noopener">Guia del recorregut</a>';
+      if (r.guideUrl) p += '<a class="popup-link" style="color:#2e7d32;font-weight:600" href="' + r.guideUrl + '" target="_blank" rel="noopener">Guía del corredor</a>';
       p += "</div>";
       marker.bindPopup(p, {maxWidth: 280});
     }
