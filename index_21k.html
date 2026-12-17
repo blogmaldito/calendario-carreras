@@ -40,7 +40,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .detail span{color:#aaa;margin-right:4px}
 .links{grid-column:1/-1;display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
 .link-web{font-size:12px;font-weight:500;color:#1565c0;text-decoration:none;border-bottom:1px solid #bbdefb}
-.link-guide{font-size:11px;font-weight:600;color:#2e7d32;background:#e8f5e9;padding:3px 10px;border-radius:10px;text-decoration:none}
+.link-guide{font-size:11px;font-weight:600;color:#2e7d32;background:#e8f5e9;padding:3px 10px;text-decoration:none}
 .legend{display:flex;gap:16px;margin-bottom:1rem}
 .legend-item{display:flex;align-items:center;gap:6px;font-size:12px;color:#666}
 .legend-dot{width:8px;height:8px;border-radius:50%}
@@ -84,7 +84,7 @@ var RACES = [
 {"name":"MITJA DE RAMS","loc":"Vic","dist":"21k · 5k","date":"21/03","month":"Marzo 2027","doy":446,"confirmed":true,"web":"https://www.lamitjaderams.cat/","guideUrl":"https://wp.me/pNuBu-qqL"},
 {"name":"MITJA PLA DE L'ESTANY","loc":"Banyoles","dist":"21k · 6k","date":"4/04","month":"Abril 2027","doy":460,"confirmed":true,"web":"https://cnbanyoles.cat/competicions/mitja-marato-del-pla-de-lestany/","guideUrl":"https://wp.me/pNuBu-nQL"},
 {"name":"MITJA MIAMI PLATJA","loc":"Montroig del Camp","dist":"21k · 10k · 5k","date":"4/04","month":"Abril 2027","doy":460,"confirmed":false,"web":"https://webtretzesports.wixsite.com/mitjamiamiplatja","guideUrl":""},
-{"name":"MITJA COSTA BRAVA","loc":"Sant Antoni de Calonge / Palamós","dist":"21k · 10k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":false,"web":"https://www.instagram.com/viabrava21/","guideUrl":""},
+{"name":"MITJA COSTA BRAVA","loc":"Palamós","dist":"21k · 10k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":true,"web":"https://viabrava.cat/","guideUrl":""},
 {"name":"MITJA DE MONTORNÈS","loc":"Montornès","dist":"21k · 6k","date":"11/04","month":"Abril 2027","doy":467,"confirmed":false,"web":"https://mitjamontornes.com/","guideUrl":"https://wp.me/pNuBu-nPO"},
 {"name":"MITJA D'EMPÚRIES","loc":"L'Escala","dist":"21k · 42k · 10k ·5k","date":"18/04","month":"Abril 2027","doy":474,"confirmed":true,"web":"https://esportslescala.cat/marato-dempuries/","guideUrl":""},
 {"name":"MITJA DELTA DE L'EBRE","loc":"Poblenou del Delta","dist":"21k","date":"18/04","month":"Abril 2027","doy":474,"confirmed":true,"web":"https://mitjadeltadelebre.com/","guideUrl":""},
@@ -105,7 +105,7 @@ var RACES = [
 {"name":"MITJA DANI DEL MARESME","loc":"Premià de Mar","dist":"21k · 10k · 6k","date":"21/11","month":"Noviembre 2027","doy":691,"confirmed":false,"web":"https://lacursadani.com/service/cursa-dani-maresme/","guideUrl":"https://wp.me/pNuBu-p91"},
 {"name":"MITJA DE L'ESPIRALL","loc":"Vilafranca","dist":"21k · 5k","date":"21/11","month":"Noviembre 2027","doy":691,"confirmed":true,"web":"https://mitja.vilafranca.cat/","guideUrl":"https://wp.me/pNuBu-p9o"},
 {"name":"MITJA DE FIGUERES","loc":"Figueres","dist":"21k · 10k","date":"5/12","month":"Diciembre 2027","doy":705,"confirmed":true,"web":"https://www.instagram.com/mitjafigueres/?hl=es","guideUrl":"https://wp.me/pNuBu-gWe"},
-{"name":"MITJA MATARÓ","loc":"Mataró","dist":"21k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":true,"web":"https://lamitjaasi.org/","guideUrl":"https://wp.me/pNuBu-oXw"},
+{"name":"MITJA MATARÓ","loc":"Mataró","dist":"21k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":true,"web":"https://lamitjaasi.org/","guideUrl":""},
 {"name":"MITJA DE VILANOVA","loc":"Vilanova i G.","dist":"21k · 10k","date":"12/12","month":"Diciembre 2027","doy":712,"confirmed":false,"web":"http://mitjavilanova.com/","guideUrl":"https://wp.me/pNuBu-pkH"}
 ];
 
@@ -116,7 +116,7 @@ function render() {
   var filtered = activeMonth === "Todos" ? RACES : RACES.filter(function(r){ return r.month === activeMonth; });
   document.getElementById("s-total").innerHTML = "<strong>" + filtered.length + "</strong> carreras";
   document.getElementById("s-conf").innerHTML = "<strong style='color:#2e7d32'>" + filtered.filter(function(r){return r.confirmed;}).length + "</strong> confirmades";
-  document.getElementById("s-guide").innerHTML = "<strong style='color:#1565c0'>" + filtered.filter(function(r){return r.guideUrl;}).length + "</strong> amb guia";
+  document.getElementById("s-guide").innerHTML = "<strong style='color:#1565c0'>" + filtered.filter(function(r){return r.guideUrl;}).length + "</strong> con guía";
 
   var byMonth = {};
   filtered.forEach(function(r){
@@ -191,7 +191,7 @@ function render() {
       if (r.guideUrl) {
         var a2 = document.createElement("a");
         a2.className = "link-guide"; a2.href = r.guideUrl; a2.target = "_blank"; a2.rel = "noopener";
-        a2.textContent = "Guia del recorregut"; links.appendChild(a2);
+        a2.textContent = "Guía del corredor"; links.appendChild(a2);
       }
       body.appendChild(links);
 
