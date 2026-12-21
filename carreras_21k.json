@@ -1,0 +1,519 @@
+[
+  {
+    "fecha": "2027-01-10",
+    "carrera": "MITJA BADIA DE ROSES",
+    "localidad": "Roses",
+    "distancias": [
+      "21k",
+      "7,5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://www.atletismeroses.cat/mitjabadiaderoses"
+  },
+  {
+    "fecha": "2027-01-10",
+    "carrera": "MITJA DE SITGES",
+    "localidad": "Sitges",
+    "distancias": [
+      "21k",
+      "Quart"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-pBU",
+    "web": "https://www.zonavipevents.com/mitja-sitges/"
+  },
+  {
+    "fecha": "2027-01-24",
+    "carrera": "MITJA DE GRANOLLERS",
+    "localidad": "Granollers",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-pLQ",
+    "web": "https://lamitja.cat/"
+  },
+  {
+    "fecha": "2027-01-31",
+    "carrera": "MITJA SANT CUGAT",
+    "localidad": "Sant Cugat del Vallès",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-pSq",
+    "web": "https://mitjasantcugat.cat/"
+  },
+  {
+    "fecha": "2027-02-07",
+    "carrera": "MITJA COLOMENCA",
+    "localidad": "Santa Coloma G.",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-q7D",
+    "web": "https://uca.cat/categoria/curses/mitja-marato-colomenca/"
+  },
+  {
+    "fecha": "2027-02-14",
+    "carrera": "MITJA DE BARCELONA",
+    "localidad": "Barcelona",
+    "distancias": [
+      "21k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-q1Y",
+    "web": "https://www.mitjamarato.barcelona/"
+  },
+  {
+    "fecha": "2027-02-21",
+    "carrera": "MITJA RURAL DE REUS",
+    "localidad": "Reus",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://webtretzesports.wixsite.com/mitjaruralreus"
+  },
+  {
+    "fecha": "2027-02-28",
+    "carrera": "MITJA DE TERRASSA",
+    "localidad": "Terrassa",
+    "distancias": [
+      "21k",
+      "5k"
+    ],
+    "terreno": "Mixta",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-pSr",
+    "web": "https://www.mitjaterrassa.org/curses/mitja-marato/"
+  },
+  {
+    "fecha": "2027-02-28",
+    "carrera": "MITJA DE CAMBRILS",
+    "localidad": "Cambrils",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-q9w",
+    "web": "https://mitjadecambrils.com/"
+  },
+  {
+    "fecha": "2027-02-28",
+    "carrera": "MITJA DE GIRONA",
+    "localidad": "Girona",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://mitjamaratogirona.cat/"
+  },
+  {
+    "fecha": "2027-03-07",
+    "carrera": "MITJA GARROTXA",
+    "localidad": "Olot",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-bX8",
+    "web": "http://www.cnolot.cat/catalan/esdeveniments-mitja-marato"
+  },
+  {
+    "fecha": "2027-03-07",
+    "carrera": "MITJA DE BALAGUER",
+    "localidad": "Balaguer",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-gma",
+    "web": "https://www.runners.cat/"
+  },
+  {
+    "fecha": "2027-03-21",
+    "carrera": "MITJA DE RAMS",
+    "localidad": "Vic",
+    "distancias": [
+      "21k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-qqL",
+    "web": "https://www.lamitjaderams.cat/"
+  },
+  {
+    "fecha": "2027-04-04",
+    "carrera": "MITJA PLA DE L'ESTANY",
+    "localidad": "Banyoles",
+    "distancias": [
+      "21k",
+      "6k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-nQL",
+    "web": "https://cnbanyoles.cat/competicions/mitja-marato-del-pla-de-lestany/"
+  },
+  {
+    "fecha": "2027-04-04",
+    "carrera": "MITJA MIAMI PLATJA",
+    "localidad": "Montroig del Camp",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "",
+    "web": "https://webtretzesports.wixsite.com/mitjamiamiplatja"
+  },
+  {
+    "fecha": "2027-04-11",
+    "carrera": "MITJA COSTA BRAVA",
+    "localidad": "Palamós",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://viabrava.cat/"
+  },
+  {
+    "fecha": "2027-04-11",
+    "carrera": "MITJA DE MONTORNÈS",
+    "localidad": "Montornès",
+    "distancias": [
+      "21k",
+      "6k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-nPO",
+    "web": "https://mitjamontornes.com/"
+  },
+  {
+    "fecha": "2027-04-18",
+    "carrera": "MITJA D'EMPÚRIES",
+    "localidad": "L'Escala",
+    "distancias": [
+      "21k",
+      "42k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://esportslescala.cat/marato-dempuries/"
+  },
+  {
+    "fecha": "2027-04-18",
+    "carrera": "MITJA DELTA DE L'EBRE",
+    "localidad": "Poblenou del Delta",
+    "distancias": [
+      "21k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://mitjadeltadelebre.com/"
+  },
+  {
+    "fecha": "2027-04-25",
+    "carrera": "MITJA DEL MEDITERRANI",
+    "localidad": "Castelldefels",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-qN3",
+    "web": "https://www.zonavipevents.com/marato-del-mediterrani/"
+  },
+  {
+    "fecha": "2027-04-25",
+    "carrera": "MITJA OTSO LA SEU D'URGELL",
+    "localidad": "La Seu d'Urgell",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://otsosport.com/ca/pages/media-maraton-otso-la-seu-durgell"
+  },
+  {
+    "fecha": "2027-04-25",
+    "carrera": "MITJA MARATÓ VIES VERDES",
+    "localidad": "Girona / Platja D'Aro",
+    "distancias": [
+      "42k",
+      "30k",
+      "21k",
+      "10k"
+    ],
+    "terreno": "Mixta",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://maratonviasverdes.com/ca/girona"
+  },
+  {
+    "fecha": "2027-05-09",
+    "carrera": "MITJA DE TÀRREGA",
+    "localidad": "Tàrrega",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-o1H",
+    "web": "https://fondistestarrega.com/ca/pc/2-mitja-marato-i-10-km-ciutat-de-tarrega"
+  },
+  {
+    "fecha": "2027-05-16",
+    "carrera": "21K LO CARO",
+    "localidad": "Tortosa",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Mixta",
+    "confirmada": true,
+    "guia": "",
+    "web": "http://www.21kloport.cat/es/inicio/"
+  },
+  {
+    "fecha": "2027-05-16",
+    "carrera": "RUN FESTIVAL TOSSA DE MAR",
+    "localidad": "Tossa de Mar",
+    "distancias": [
+      "21k",
+      "42k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-l6k",
+    "web": "https://runfestivaltossa.com/"
+  },
+  {
+    "fecha": "2027-10-17",
+    "carrera": "MITJA DE MOLLERUSSA",
+    "localidad": "Mollerussa",
+    "distancias": [
+      "21k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-swL",
+    "web": "https://sites.google.com/mollerussa.cat/mitjamollerussa/"
+  },
+  {
+    "fecha": "2027-10-17",
+    "carrera": "MITJA DE PUIGCERDÀ",
+    "localidad": "Puigcerdà",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-szK",
+    "web": "https://www.puigcerda.cat/ca/serveis/esports/28a-mitja-marato-de-puigcerda-by-bwt-2026/"
+  },
+  {
+    "fecha": "2027-10-17",
+    "carrera": "MITJA DE VILA-SECA",
+    "localidad": "Vila-Seca",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-oXn",
+    "web": "https://www.runnersvilaseca.com/lamedia"
+  },
+  {
+    "fecha": "2027-10-24",
+    "carrera": "MITJA VENDRELL",
+    "localidad": "Coma-ruga",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-p0z",
+    "web": "https://mitjavendrell.runnerselvendrell.cat/"
+  },
+  {
+    "fecha": "2027-10-24",
+    "carrera": "MITJA COSTA BARCELONA - MARESME",
+    "localidad": "Calella",
+    "distancias": [
+      "21k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-oO7",
+    "web": "https://gesport.cat/mitja-marato-costa-barcelona-maresme-2026/"
+  },
+  {
+    "fecha": "2027-11-07",
+    "carrera": "MITJA DE TARRAGONA",
+    "localidad": "Tarragona",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-oWQ",
+    "web": "https://www.mitjatarragona.cat/es/"
+  },
+  {
+    "fecha": "2027-11-14",
+    "carrera": "MITJA DE LLEIDA",
+    "localidad": "Lleida",
+    "distancias": [
+      "21k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-t0u",
+    "web": "https://mitjalleida.com/"
+  },
+  {
+    "fecha": "2027-11-14",
+    "carrera": "MITJA DE RIPOLL",
+    "localidad": "Ripoll",
+    "distancias": [
+      "21k",
+      "10k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-sYS",
+    "web": "https://www.mitjamarato.cat/"
+  },
+  {
+    "fecha": "2027-11-21",
+    "carrera": "MITJA GAVÀ",
+    "localidad": "Gavà",
+    "distancias": [
+      "21k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-oXw",
+    "web": "https://www.instagram.com/mitjagava/?hl=es"
+  },
+  {
+    "fecha": "2027-11-21",
+    "carrera": "MITJA DANI DEL MARESME",
+    "localidad": "Premià de Mar",
+    "distancias": [
+      "21k",
+      "10k",
+      "6k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-p91",
+    "web": "https://lacursadani.com/service/cursa-dani-maresme/"
+  },
+  {
+    "fecha": "2027-11-21",
+    "carrera": "MITJA DE L'ESPIRALL",
+    "localidad": "Vilafranca",
+    "distancias": [
+      "21k",
+      "5k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-p9o",
+    "web": "https://mitja.vilafranca.cat/"
+  },
+  {
+    "fecha": "2027-12-05",
+    "carrera": "MITJA DE FIGUERES",
+    "localidad": "Figueres",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "https://wp.me/pNuBu-gWe",
+    "web": "https://www.instagram.com/mitjafigueres/?hl=es"
+  },
+  {
+    "fecha": "2027-12-12",
+    "carrera": "MITJA MATARÓ",
+    "localidad": "Mataró",
+    "distancias": [
+      "21k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": true,
+    "guia": "",
+    "web": "https://lamitjaasi.org/"
+  },
+  {
+    "fecha": "2027-12-12",
+    "carrera": "MITJA DE VILANOVA",
+    "localidad": "Vilanova i G.",
+    "distancias": [
+      "21k",
+      "10k"
+    ],
+    "terreno": "Asfalto",
+    "confirmada": false,
+    "guia": "https://wp.me/pNuBu-pkH",
+    "web": "http://mitjavilanova.com/"
+  }
+]
