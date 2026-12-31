@@ -43,12 +43,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;height:1
 .popup-sub{font-size:11px;color:#888;margin-bottom:4px}
 .popup-link{display:block;font-size:11px;color:#1565c0;margin-top:4px;text-decoration:none}
 .popup-guide{display:inline-block;font-size:11px;font-weight:600;color:#2e7d32;background:#e8f5e9;padding:2px 8px;border-radius:8px;margin-top:5px;text-decoration:none}
+/*TL*/.tl-wrap{width:100%;min-width:260px;max-width:600px;margin:2px 0 6px;flex:1 1 100%}
+.tl-label{font-size:12px;color:#444;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tl-label b{font-weight:700;color:#111}
+.tl-reset{font-size:11px;font-weight:500;padding:3px 9px;border:1px solid #ddd;background:#fff;color:#666;cursor:pointer;border-radius:0}
+.tl-reset:hover{background:#f5f5f5}
+.tl-bar{position:relative;height:22px}
+.tl-track{position:absolute;left:0;right:0;top:9px;height:4px;background:#ddd}
+.tl-fill{position:absolute;top:9px;height:4px;background:#111}
+.tl-bar input[type=range]{position:absolute;left:0;top:0;width:100%;height:22px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.tl-bar input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;pointer-events:auto;width:12px;height:20px;background:#111;border:2px solid #fff;border-radius:0;cursor:ew-resize}
+.tl-bar input[type=range]::-moz-range-thumb{pointer-events:auto;width:8px;height:18px;background:#111;border:2px solid #fff;border-radius:0;cursor:ew-resize}
+.tl-bar input[type=range]::-webkit-slider-runnable-track{background:none;height:22px}
+.tl-bar input[type=range]::-moz-range-track{background:none;height:22px}
+.tl-pills{display:flex;gap:2px;margin-top:3px}
+.tl-pill{flex:1 1 0;font-size:10px;font-weight:600;padding:3px 0;border:1px solid #ddd;background:#fff;color:#666;cursor:pointer;border-radius:0;text-transform:uppercase;letter-spacing:.03em}
+.tl-pill:hover:not(.active){background:#f5f5f5}
+.tl-pill.active{background:#111;color:#fff;border-color:#111}
+@media(max-width:480px){.tl-pill{font-size:9px}}
 </style>
 </head>
 <body>
 <div class="topbar">
   <div class="row1">
-    <span class="maptitle" id="maptitle" onclick="titleClick()">Mitges Maratons Catalunya 2026-27</span>
+    <span class="maptitle" id="maptitle" onclick="titleClick()">Mitges Maratons Catalunya 2027</span>
     <div class="searchwrap">
       <span class="searchicon">&#128269;</span>
       <input class="searchinput" id="sinput" type="text" placeholder="Buscar carrera...">
@@ -87,9 +105,9 @@ var RACES = [
 {"name": "MITJA DE GIRONA", "loc": "Girona", "dist": "21k", "date": "28/02", "month": "Febrero 2027", "doy": 425, "confirmed": true, "web": "https://mitjamaratogirona.cat/", "guideUrl": "", "lat": 41.9794, "lng": 2.8214},
 {"name": "MITJA GARROTXA", "loc": "Olot", "dist": "21k · 10k", "date": "07/03", "month": "Marzo 2027", "doy": 432, "confirmed": true, "web": "http://www.cnolot.cat/catalan/esdeveniments-mitja-marato", "guideUrl": "https://wp.me/pNuBu-bX8", "lat": 42.183, "lng": 2.4894},
 {"name": "MITJA DE BALAGUER", "loc": "Balaguer", "dist": "21k · 10k · 5k", "date": "07/03", "month": "Marzo 2027", "doy": 432, "confirmed": true, "web": "https://www.runners.cat/", "guideUrl": "https://wp.me/pNuBu-gma", "lat": 41.7905, "lng": 0.8085},
-{"name": "MITJA DE RAMS", "loc": "Vic", "dist": "21k · 5k", "date": "21/03", "month": "Marzo 2027", "doy": 446, "confirmed": true, "web": "https://www.lamitjaderams.cat/", "guideUrl": "https://wp.me/pNuBu-qqL", "lat": 41.9307, "lng": 2.2541},
+{"name": "MITJA DE RAMS", "loc": "Vic", "dist": "21k · 5k", "date": "14/03", "month": "Marzo 2027", "doy": 439, "confirmed": true, "web": "https://www.lamitjaderams.cat/", "guideUrl": "https://wp.me/pNuBu-qqL", "lat": 41.9307, "lng": 2.2541},
 {"name": "MITJA PLA DE L'ESTANY", "loc": "Banyoles", "dist": "21k · 6k", "date": "04/04", "month": "Abril 2027", "doy": 460, "confirmed": true, "web": "https://cnbanyoles.cat/competicions/mitja-marato-del-pla-de-lestany/", "guideUrl": "https://wp.me/pNuBu-nQL", "lat": 42.1172, "lng": 2.7651},
-{"name": "MITJA COSTA BRAVA", "loc": "Palamós", "dist": "21k · 10k", "date": "10/04", "month": "Abril 2027", "doy": 466, "confirmed": true, "web": "https://viabrava.cat/", "guideUrl": "", "lat": 41.8383, "lng": 3.0969},
+{"name": "MITJA COSTA BRAVA", "loc": "Palamós / Calonge i Sant Antoni", "dist": "21k · 10k", "date": "10/04", "month": "Abril 2027", "doy": 466, "confirmed": true, "web": "https://viabrava.cat/", "guideUrl": "", "lat": 41.8383, "lng": 3.0969},
 {"name": "MITJA DE MONTORNÈS", "loc": "Montornès", "dist": "21k · 6k", "date": "11/04", "month": "Abril 2027", "doy": 467, "confirmed": false, "web": "https://mitjamontornes.com/", "guideUrl": "https://wp.me/pNuBu-nPO", "lat": 41.5392, "lng": 2.2696},
 {"name": "MITJA D'EMPÚRIES", "loc": "L'Escala", "dist": "21k · 42k · 10k ·5k", "date": "18/04", "month": "Abril 2027", "doy": 474, "confirmed": true, "web": "https://esportslescala.cat/marato-dempuries/", "guideUrl": "", "lat": 42.1151, "lng": 3.1348},
 {"name": "MITJA DELTA DE L'EBRE", "loc": "Poblenou del Delta", "dist": "21k", "date": "18/04", "month": "Abril 2027", "doy": 474, "confirmed": true, "web": "https://mitjadeltadelebre.com/", "guideUrl": "", "lat": 40.7275, "lng": 0.6792},
@@ -150,13 +168,7 @@ function makeIcon(confirmed) {
 // Filter
 function getFiltered() {
   return RACES.filter(function(r) {
-    if (activeFilter !== "Todos") {
-      if (activeFilter === "2026" || activeFilter === "2027") {
-        if (r.year !== activeFilter) return false;
-      } else {
-        if (r.month !== activeFilter) return false;
-      }
-    }
+    if (!tlInRange(r)) return false;
     if (searchFilter && r.name !== searchFilter) return false;
     return true;
   });
@@ -216,26 +228,40 @@ map.on("click", function(e) {
 });
 
 // Filters
-function buildFilters() {
-  var el = document.getElementById("filters");
-  el.innerHTML = "";
-  var months = ["Todos"].concat(MONTH_ORDER.filter(function(m) {
-    return RACES.some(function(r) { return r.month === m; });
-  }));
-  months.forEach(function(m) {
-    var btn = document.createElement("button");
-    btn.className = "fbtn" + (m === activeFilter ? " active" : "");
-    if (m === "Todos") { btn.textContent = "Todos"; }
-    else { var p = m.split(" "); btn.textContent = (SHORT[p[0]] || p[0]) + " " + p[1]; }
-    btn.addEventListener("click", function() {
-      activeFilter = m;
-      document.querySelectorAll(".fbtn").forEach(function(b){ b.classList.remove("active"); });
-      btn.classList.add("active");
-      renderMarkers();
-    });
-    el.appendChild(btn);
+/*TL*/var TL_MIN=367,TL_MAX=731,tlLo=367,tlHi=731;
+var TL_ABR=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+var TL_DM=[31,28,31,30,31,30,31,31,30,31,30,31];
+function tlStart(i){var s=367;for(var k=0;k<i;k++)s+=TL_DM[k];return s;}
+function tlStr(d){var n=d-366,m=0;while(n>TL_DM[m]){n-=TL_DM[m];m++;}return n+' '+TL_ABR[m];}
+function tlInRange(r){return r.doy>=tlLo&&r.doy<=tlHi;}
+function tlUpdate(){
+  var sp=TL_MAX-TL_MIN,f=document.getElementById('tl-fill');
+  f.style.left=((tlLo-TL_MIN)/sp*100)+'%';f.style.width=((tlHi-tlLo)/sp*100)+'%';
+  document.getElementById('tl-text').innerHTML='<b>'+tlStr(tlLo)+'</b> &ndash; <b>'+tlStr(tlHi)+'</b> 2027';
+  document.getElementById('tl-lo').value=tlLo;document.getElementById('tl-hi').value=tlHi;
+  document.querySelectorAll('.tl-pill').forEach(function(b,i){
+    b.classList.toggle('active',tlLo===tlStart(i)&&tlHi===tlStart(i)+TL_DM[i]-1);
   });
 }
+function tlSet(lo,hi){tlLo=lo;tlHi=hi;tlUpdate();renderMarkers();}
+function buildTimeline(host){
+  if(!host)return;
+  var p='';for(var i=0;i<12;i++)p+='<button class="tl-pill" style="flex-grow:'+TL_DM[i]+'" data-m="'+i+'">'+TL_ABR[i]+'</button>';
+  host.innerHTML='<div class="tl-wrap"><div class="tl-label"><span id="tl-text"></span><button class="tl-reset" id="tl-reset">Todo el año</button></div>'+
+   '<div class="tl-bar"><div class="tl-track"></div><div class="tl-fill" id="tl-fill"></div>'+
+   '<input type="range" id="tl-lo" min="367" max="731" value="367" step="1" aria-label="Desde">'+
+   '<input type="range" id="tl-hi" min="367" max="731" value="731" step="1" aria-label="Hasta"></div>'+
+   '<div class="tl-pills">'+p+'</div></div>';
+  var lo=document.getElementById('tl-lo'),hi=document.getElementById('tl-hi');
+  lo.oninput=function(){tlLo=Math.min(+lo.value,tlHi);tlUpdate();renderMarkers();};
+  hi.oninput=function(){tlHi=Math.max(+hi.value,tlLo);tlUpdate();renderMarkers();};
+  document.getElementById('tl-reset').onclick=function(){tlSet(TL_MIN,TL_MAX);};
+  document.querySelectorAll('.tl-pill').forEach(function(b){b.onclick=function(){
+    var i=+b.getAttribute('data-m'),s=tlStart(i),e=s+TL_DM[i]-1;
+    if(tlLo===s&&tlHi===e)tlSet(TL_MIN,TL_MAX);else tlSet(s,e);};});
+  tlUpdate();
+}
+function buildFilters() { buildTimeline(document.getElementById("filters")); }
 
 // Search
 var elInput = document.getElementById("sinput");
